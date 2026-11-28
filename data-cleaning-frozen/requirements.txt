@@ -1,0 +1,8 @@
+# Python 3.10+; install PyTorch appropriate to your CPU/GPU if needed
+jupyterlab>=4.0
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+keras>=3.0
+torch>=2.0
+h5py>=3.8

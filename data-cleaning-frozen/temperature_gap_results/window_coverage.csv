@@ -1,0 +1,4 @@
+split,original_eligible,temperature_eligible_full,added
+train,147001,147063,62
+validation,37320,37320,0
+test,36790,36806,16

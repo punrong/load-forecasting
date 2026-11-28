@@ -1,0 +1,47 @@
+{
+  "raw_date_start": "2016-07-01",
+  "raw_date_end": "2017-12-31",
+  "train_end": "2017-06-30",
+  "validation_end": "2017-09-30",
+  "houses": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    20,
+    22
+  ],
+  "max_forward_fill_hours": 3,
+  "residential_rows": 224009,
+  "residential_missing_observations": 1386,
+  "residential_unfilled_inputs": 957,
+  "eligible_next_hour_by_target_split": {
+    "test": 36835,
+    "train": 147200,
+    "validation": 37404
+  },
+  "weather_rows": 26352,
+  "weather_missing_observations": 48,
+  "weather_imputation_counts": {
+    "observed": 26304,
+    "training_station_month_hour_mean": 28,
+    "forward_fill": 20
+  },
+  "warnings": [
+    "Residential timezone and fall repeated-hour interpretation are provisional.",
+    "Weather and load hour conventions are not verified; files are not joined.",
+    "Eligible flags cover electricity only; check weather availability separately.",
+    "Existing model loaders need changes to use these outputs and the shared date splits."
+  ]
+}

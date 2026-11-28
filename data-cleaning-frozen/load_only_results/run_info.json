@@ -1,0 +1,24 @@
+{
+  "source_sha256": "db2d3be573849e0c372cf8efda37cdd07a92867f319ca8b2ed409b0adfbf4c21",
+  "preprocessing_manifest_sha256": "382299612ee56ec29fa5a2627fbb6b76e8f340259b5a51ab447efb8d18e81838",
+  "data_and_split_sha256": "83adf420bd26ab3a5cfcbdc2849b23e4c09b35df7648638072faac75b1e9abec",
+  "split_counts": {
+    "train": 147001,
+    "validation": 37320,
+    "test": 36790
+  },
+  "window_size": 24,
+  "features": [
+    "energy_input_kWh",
+    "energy_missing"
+  ],
+  "energy_mean_training_observed_kWh": 0.8820453809189569,
+  "energy_std_training_observed_kWh": 0.9004726437680852,
+  "seed": 42,
+  "epochs_per_model": 15,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "smoke_test": false,
+  "best_model_selection": "minimum validation MSE; 15 training epochs for each model unless smoke test",
+  "timestamp_note": "Residential hour/DST mapping remains provisional; no weather is used."
+}

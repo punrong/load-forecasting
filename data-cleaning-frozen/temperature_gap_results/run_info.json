@@ -1,0 +1,39 @@
+{
+  "window_size": 24,
+  "epochs_per_model": 15,
+  "seed": 42,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "temperature_tolerance_c": 2.0,
+  "minimum_matches": 5,
+  "lookback_days": 365,
+  "matches": "same house, local weekday and hour, observed train load and observed station temperature; before gap start",
+  "source_load_sha256": "db2d3be573849e0c372cf8efda37cdd07a92867f319ca8b2ed409b0adfbf4c21",
+  "source_weather_sha256": "24ebde0aaf1350db6079e7ebd598187f8ab634eee5e6d4df049ab7879ee2081d",
+  "source_metadata_sha256": "bbad07e029b6d0488a16ba589b99870aeebf073cc6c0f260cfeef6b1f160ff3c",
+  "manifest_sha256": "382299612ee56ec29fa5a2627fbb6b76e8f340259b5a51ab447efb8d18e81838",
+  "features": [
+    "energy_temperature_input_kWh",
+    "energy_missing"
+  ],
+  "scaling_mean_observed_train": 0.8820453809189569,
+  "scaling_std_observed_train": 0.9004726437680852,
+  "best_epochs": {
+    "LSTM": 14,
+    "Transformer": 14
+  },
+  "smoke_test": false,
+  "prior_comparison_status": "Verified source, configuration, target keys and values; matched comparison saved.",
+  "warning": "Nominal local hour alignment is unverified; training reference library reaches beyond 24 hours.",
+  "counts_original": {
+    "train": 147001,
+    "validation": 37320,
+    "test": 36790
+  },
+  "counts_used": {
+    "train": 147063,
+    "validation": 37320,
+    "test": 36806
+  },
+  "temperature_estimated_hours": 515
+}
